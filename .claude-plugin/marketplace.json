@@ -1,0 +1,7 @@
+{
+  "name": "linkedin-hook-writer",
+  "owner": {"name": "Ryan Carruthers"},
+  "plugins": [
+    {"name": "linkedin-hook-writer", "source": "./", "description": "LinkedIn hook writer with a length checker."}
+  ]
+}

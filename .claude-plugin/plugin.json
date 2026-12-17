@@ -1,0 +1,8 @@
+{
+  "name": "linkedin-hook-writer",
+  "version": "1.0.0",
+  "description": "Writes 8-10 LinkedIn hooks (the lines before '...more') for a draft or topic, in four formats with hard length rules, and checks every hook with a script before showing it.",
+  "author": {"name": "Ryan Carruthers"},
+  "license": "MIT",
+  "keywords": ["linkedin", "copywriting", "hooks", "content", "social"]
+}
